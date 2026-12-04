@@ -1,0 +1,20 @@
+{
+  "name": "docstring_parser_fork",
+  "package": "docstring_parser_fork",
+  "version": "1.0.0",
+  "title": "مكتبة docstring_parser_fork — مكتبة docstring_parser للغة APL للغة APL",
+  "description": "مكتبة docstring_parser للغة APL. كلمات عربية للغة APL تلف حزمة docstring_parser.",
+  "entry": "docstring_parser_fork_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "docstring_parser_fork"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "docstring_parser_fork"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-docstring_parser_fork"
+}
