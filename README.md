@@ -24,7 +24,7 @@ pip install docstring_parser_fork
 
 ## الكلمات اللي بتضيفها
 
-**57 عنصراً عربياً** (الدوال: 54، الثوابت: 3).
+**51 عنصراً عربياً** (الدوال: 48، الثوابت: 3).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -46,14 +46,10 @@ pip install docstring_parser_fork
 | `دوكسترينج_بارسير_جوجل_سيكتيون` | `docstring_parser.google.Section` | دالة |
 | `دوكسترينج_بارسير_جوجل_سيكتيون_نوع` | `docstring_parser.google.SectionType` | دالة |
 | `دوكسترينج_بارسير_جوجل_كومبوس` | `docstring_parser.google.compose` | دالة |
-| `دوكسترينج_بارسير_ريست_اتر_بارسير_اتريبوت` | `docstring_parser.rest_attr_parser.Attribute` | دالة |
-| `دوكسترينج_بارسير_ريست_اتر_بارسير_بارس_اتريبوت_بلوك` | `docstring_parser.rest_attr_parser.parse_attribute_block` | دالة |
-| `دوكسترينج_بارسير_ريست_اتر_بارسير_بارس_اتريبوتيس` | `docstring_parser.rest_attr_parser.parse_attributes` | دالة |
 | `دوكسترينج_بارسير_ريست_بارس` | `docstring_parser.rest.parse` | دالة |
 | `دوكسترينج_بارسير_ريست_كومبوس` | `docstring_parser.rest.compose` | دالة |
 | `دوكسترينج_بارسير_كومون_بارس_خطأ` | `docstring_parser.common.ParseError` | دالة |
 | `دوكسترينج_بارسير_كومون_دوكسترينج` | `docstring_parser.common.Docstring` | دالة |
-| `دوكسترينج_بارسير_كومون_دوكسترينج_اتر` | `docstring_parser.common.DocstringAttr` | دالة |
 | `دوكسترينج_بارسير_كومون_دوكسترينج_بارام` | `docstring_parser.common.DocstringParam` | دالة |
 | `دوكسترينج_بارسير_كومون_دوكسترينج_ديبريكاتيد` | `docstring_parser.common.DocstringDeprecated` | دالة |
 | `دوكسترينج_بارسير_كومون_دوكسترينج_ريتورنس` | `docstring_parser.common.DocstringReturns` | دالة |
@@ -61,9 +57,7 @@ pip install docstring_parser_fork
 | `دوكسترينج_بارسير_كومون_دوكسترينج_ستيل` | `docstring_parser.common.DocstringStyle` | دالة |
 | `دوكسترينج_بارسير_كومون_دوكسترينج_ميتا` | `docstring_parser.common.DocstringMeta` | دالة |
 | `دوكسترينج_بارسير_كومون_دوكسترينج_يكسامبل` | `docstring_parser.common.DocstringExample` | دالة |
-| `دوكسترينج_بارسير_كومون_دوكسترينج_يلدس` | `docstring_parser.common.DocstringYields` | دالة |
 | `دوكسترينج_بارسير_كومون_رينديرينج_ستيل` | `docstring_parser.common.RenderingStyle` | دالة |
-| `دوكسترينج_بارسير_نومبيدوك_اتر_سيكتيون` | `docstring_parser.numpydoc.AttrSection` | دالة |
 | `دوكسترينج_بارسير_نومبيدوك_بارام_سيكتيون` | `docstring_parser.numpydoc.ParamSection` | دالة |
 | `دوكسترينج_بارسير_نومبيدوك_بارس` | `docstring_parser.numpydoc.parse` | دالة |
 | `دوكسترينج_بارسير_نومبيدوك_ديبريكاتيون_سيكتيون` | `docstring_parser.numpydoc.DeprecationSection` | دالة |
