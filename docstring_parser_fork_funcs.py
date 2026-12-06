@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة docstring_parser_fork لـ APL.
 
-مكتبة docstring_parser للغة APL.
+مكتبة docstring_parser_fork — مكتبة docstring_parser للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية docstring_parser، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -27,14 +27,10 @@ DOCSTRING_PARSER_FORK_FUNCS = {
     "دوكسترينج_بارسير_جوجل_سيكتيون": "docstring_parser.google.Section",
     "دوكسترينج_بارسير_جوجل_سيكتيون_نوع": "docstring_parser.google.SectionType",
     "دوكسترينج_بارسير_جوجل_كومبوس": "docstring_parser.google.compose",
-    "دوكسترينج_بارسير_ريست_اتر_بارسير_اتريبوت": "docstring_parser.rest_attr_parser.Attribute",
-    "دوكسترينج_بارسير_ريست_اتر_بارسير_بارس_اتريبوت_بلوك": "docstring_parser.rest_attr_parser.parse_attribute_block",
-    "دوكسترينج_بارسير_ريست_اتر_بارسير_بارس_اتريبوتيس": "docstring_parser.rest_attr_parser.parse_attributes",
     "دوكسترينج_بارسير_ريست_بارس": "docstring_parser.rest.parse",
     "دوكسترينج_بارسير_ريست_كومبوس": "docstring_parser.rest.compose",
     "دوكسترينج_بارسير_كومون_بارس_خطأ": "docstring_parser.common.ParseError",
     "دوكسترينج_بارسير_كومون_دوكسترينج": "docstring_parser.common.Docstring",
-    "دوكسترينج_بارسير_كومون_دوكسترينج_اتر": "docstring_parser.common.DocstringAttr",
     "دوكسترينج_بارسير_كومون_دوكسترينج_بارام": "docstring_parser.common.DocstringParam",
     "دوكسترينج_بارسير_كومون_دوكسترينج_ديبريكاتيد": "docstring_parser.common.DocstringDeprecated",
     "دوكسترينج_بارسير_كومون_دوكسترينج_ريتورنس": "docstring_parser.common.DocstringReturns",
@@ -42,9 +38,7 @@ DOCSTRING_PARSER_FORK_FUNCS = {
     "دوكسترينج_بارسير_كومون_دوكسترينج_ستيل": "docstring_parser.common.DocstringStyle",
     "دوكسترينج_بارسير_كومون_دوكسترينج_ميتا": "docstring_parser.common.DocstringMeta",
     "دوكسترينج_بارسير_كومون_دوكسترينج_يكسامبل": "docstring_parser.common.DocstringExample",
-    "دوكسترينج_بارسير_كومون_دوكسترينج_يلدس": "docstring_parser.common.DocstringYields",
     "دوكسترينج_بارسير_كومون_رينديرينج_ستيل": "docstring_parser.common.RenderingStyle",
-    "دوكسترينج_بارسير_نومبيدوك_اتر_سيكتيون": "docstring_parser.numpydoc.AttrSection",
     "دوكسترينج_بارسير_نومبيدوك_بارام_سيكتيون": "docstring_parser.numpydoc.ParamSection",
     "دوكسترينج_بارسير_نومبيدوك_بارس": "docstring_parser.numpydoc.parse",
     "دوكسترينج_بارسير_نومبيدوك_ديبريكاتيون_سيكتيون": "docstring_parser.numpydoc.DeprecationSection",
@@ -71,12 +65,12 @@ DOCSTRING_PARSER_FORK_CONSTS = {
     "دوكسترينج_بارسير_جوجل_سيكتيون_نوع_مولتيبل": "docstring_parser.google.SectionType.MULTIPLE",
 }
 
-IMPORT_MODULES = ['docstring_parser', 'docstring_parser.attrdoc', 'docstring_parser.common', 'docstring_parser.epydoc', 'docstring_parser.google', 'docstring_parser.numpydoc', 'docstring_parser.parser', 'docstring_parser.rest', 'docstring_parser.rest_attr_parser', 'docstring_parser.util']
+IMPORT_MODULES = ['docstring_parser', 'docstring_parser.attrdoc', 'docstring_parser.common', 'docstring_parser.epydoc', 'docstring_parser.google', 'docstring_parser.numpydoc', 'docstring_parser.parser', 'docstring_parser.rest', 'docstring_parser.util']
 IMPORT_CHECK = r"(?<![\w.])(?:docstring_parser)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 DOCSTRING_PARSER_FORK_HELP = [
-    "# docstring_parser_fork - مكتبة docstring_parser للغة APL",
+    "# docstring_parser_fork - مكتبة docstring_parser_fork — مكتبة docstring_parser للغة APL للغة APL",
 ]
 
 _DOCSTRING_PARSER_FORK_TOKEN = re.compile(
